@@ -40,7 +40,7 @@ All content is collaboratively written, openly reviewed, and published under Cre
 
 | Repository | Description |
 | :--- | :--- |
-| [`gtmc`](https://github.com/gtmchq/gtmc) | The website — Next.js 16, React 19, TypeScript. The reader, draft editor, and content pipeline. |
+| [`gtmc`](https://github.com/techmc-wiki/gtmc) | The website — Next.js 16, React 19, TypeScript. The reader, draft editor, and content pipeline. |
 | [`articles`](https://github.com/gtmchq/articles) | Article storage — Markdown chapters, frontmatter schema, custom extensions. The textbook content. |
 | [`translation`](https://github.com/gtmchq/translation) | AI-assisted translation workflow — Minecraft-context-aware, integrated with TechMC glossary. |
 | [`features`](https://github.com/gtmchq/features) | Feature reports and data for the GTMC website. |
